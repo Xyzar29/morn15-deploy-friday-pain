@@ -9,8 +9,8 @@ set, overrides the output directory (used for local verification).
 import os
 
 LINE = (
-    "Friday 4:47pm: 'tiny tweak' deployed. 2:13am: suit on, laptop on a "
-    "wedding-bathroom sink, rolling back prod to muffled DJ bass."
+    "Friday 4:47pm: 'tiny tweak' deployed. 2:13am: suited up, laptop "
+    "balanced on a wedding-bathroom sink, rolling back prod to muffled DJ bass."
 )
 
 
